@@ -1,0 +1,11 @@
+{
+  "name": "claw-secret",
+  "version": "1.0.0",
+  "description": "Prevents secret leaks by scanning for keys",
+  "main": "index.js",
+  "bin": {
+    "claw-secret": "./index.js"
+  },
+  "author": "Julian Thorne",
+  "license": "MIT"
+}
