@@ -1,0 +1,16 @@
+{
+  "tests": [
+    {
+      "name": "Help command",
+      "command": "node index.js help",
+      "expectStdout": "Usage:",
+      "expectExitCode": 0
+    },
+    {
+      "name": "Scan clean directory",
+      "command": "node index.js scan .",
+      "expectStdout": "No secrets found",
+      "expectExitCode": 0
+    }
+  ]
+}
