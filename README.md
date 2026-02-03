@@ -1,5 +1,16 @@
 # claw-secret
 
+## Install
+
+```bash
+git clone https://github.com/julianthorne2jz/claw-secret
+cd claw-secret
+npm link
+```
+
+Now you can use `claw-secret` from anywhere.
+
+
 Prevents secret leaks by scanning for keys
 
 ## Installation
